@@ -270,6 +270,26 @@ Exploring AI capabilities to improve the reliability and observability of enterp
 
 ---
 
+---
+
+## 🏅 Certifications & Professional Credentials
+
+Committed to continuous learning and professional development across enterprise architecture, software architecture, cloud computing, and artificial intelligence.
+
+### Software & Enterprise Architecture
+- iSAQB Certified Professional for Software Architecture – Foundation Level (CPSA-F)
+- TOGAF Enterprise Architecture Certification — In Progress
+
+### Cloud & Infrastructure
+- AWS Certified Solutions Architect – Associate
+- Google Cloud Professional Cloud Architect
+- Google Cloud Professional Cloud Developer
+
+### Artificial Intelligence
+- Microsoft Certified: Azure AI Fundamentals (AI-900)
+
+---
+
 ## 🌱 Current Interests
 
 - Enterprise Architecture & Solution Architecture
