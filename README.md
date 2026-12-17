@@ -270,8 +270,6 @@ Exploring AI capabilities to improve the reliability and observability of enterp
 
 ---
 
----
-
 ## 🏅 Certifications & Professional Credentials
 
 Committed to continuous learning and professional development across enterprise architecture, software architecture, cloud computing, and artificial intelligence.
