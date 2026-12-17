@@ -316,3 +316,5 @@ My GitHub showcases the systems, architectural patterns, and technical experimen
 
 📧 Email: pswied.ai@gmail.com
 
+Für Anfragen zu unseren Dienstleistungen für deutsche Unternehmen in Indonesien schreiben Sie uns gerne eine E-Mail.
+
