@@ -1,6 +1,6 @@
 # Hi there, I'm Widodo (Wied) 👋
 
-### Software Architect | Enterprise AI & Cloud Solutions | Banking, Payment & Fintech Technology
+### Software Architect | Senior Software Engineer | AI & Cloud Solutions | Banking, Payment & Fintech Technology
 
 Welcome to my GitHub profile!
 
